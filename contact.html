@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<!--
+Student Name: Micah Lingerfelt
+File Name: contact.html
+Date: 12/04/2026
+Chapter: 11
+Assignment: Consider Your Turn
+-->
+<html lang="en">
+
+    <head>
+
+        <title>Contact and Collaboration | Micah L. Lingerfelt</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto&amp;display=swap" rel="stylesheet">
+
+        <meta name="description" content="Contact me about software development, programming projects, career opportunities, and collaboration.">
+</head>
+
+    <body>
+
+        <header>
+
+            <!-- Portfolio portrait and tagline -->
+            <figure class="profile-figure">
+
+                <img src="images/micah_portfolio.jpg" alt="Portrait of Micah">
+
+                <figcaption class="profile-caption">
+
+                    <span class="mobile">Future Software Developer</span>
+                    <span class="tablet-desktop">Future Software Developer/Video Game Developer</span>
+
+                </figcaption>
+
+            </figure>
+
+            <p><strong>ML</strong></p>
+
+            <h1>Micah L. Lingerfelt's Portfolio</h1>
+
+        </header>
+
+
+        <!-- Chapter 10: Mobile hamburger navigation -->
+        <nav class="mobile-nav" aria-label="Mobile navigation">
+            <button class="menu-toggle" type="button"
+                    aria-label="Toggle navigation menu"
+                    aria-controls="mobile-menu"
+                    aria-expanded="false">&#9776;</button>
+
+            <div id="mobile-menu" hidden>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Me</a>
+                <a href="projects.html">Projects</a>
+                <a href="skills.html">Skills</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+
+        <nav class="tablet-desktop">
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+        <hr>
+
+        <!-- Main content of the webpage -->
+        <main>
+
+            <section id="contact">
+
+                <h2>Contact Me</h2>
+
+                <p>Feel free to contact me via email about my projects, software development, or video game development. I'm always interested in learning, collaborating, and connecting with others who share similar interests.</p>
+
+                <p>Email: <a href="mailto:e3411641@student.dcccd.edu">e3411641@student.dcccd.edu</a></p>
+
+                <!-- Chapter 8: Contact form -->
+                <section class="contact-form-section">
+
+                    <h3>Send Me a Message</h3>
+
+                    <p>Fill out the form below to send a message directly from this website.</p>
+
+                    <form id="contact-form" class="contact-form" action="https://formspree.io/f/mjyrbzkj" method="POST">
+
+                        <fieldset>
+
+                            <legend>Contact Information</legend>
+
+                            <div class="form-grid">
+
+                                <!-- Name field -->
+                                <div class="form-field">
+
+                                    <label for="visitor-name">Full Name:</label>
+
+                                    <input type="text" id="visitor-name" name="name" placeholder="Enter your name" required>
+
+                                </div>
+
+                                <!-- Email field -->
+                                <div class="form-field">
+
+                                    <label for="visitor-email">Email Address:</label>
+
+                                    <input type="email" id="visitor-email" name="email" placeholder="Enter your email" required>
+
+                                </div>
+
+                                <!-- Subject field -->
+                                <div class="form-field">
+
+                                    <label for="message-subject">Subject:</label>
+
+                                    <input type="text" id="message-subject" name="subject" placeholder="Enter a subject" required>
+
+                                </div>
+
+                                <!-- Topic selection -->
+                                <div class="form-field">
+
+                                    <label for="contact-topic">Reason for Contact:</label>
+
+                                    <select id="contact-topic" name="topic" required>
+
+                                        <option value="">Select a topic</option>
+                                        <option value="Software Development">Software Development</option>
+                                        <option value="Game Development">Game Development</option>
+                                        <option value="Collaboration">Collaboration</option>
+                                        <option value="General Question">General Question</option>
+
+                                    </select>
+
+                                </div>
+
+                                <!-- Message field -->
+                                <div class="form-field full-width">
+
+                                    <label for="visitor-message">Message:</label>
+
+                                    <textarea id="visitor-message" name="message" rows="6" placeholder="Type your message here" required></textarea>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Submit button -->
+                            <div class="form-actions">
+
+                                <button type="submit" class="submit-button">Send Message</button>
+
+                            </div>
+
+                        </fieldset>
+
+                    <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+</form>
+
+                </section>
+
+                <!-- College information -->
+                <section id="college">
+
+                    <h3>My College</h3>
+
+                    <p>Dallas College - Eastfield Campus</p>
+
+                    <iframe class="map" title="Map of Dallas College Eastfield Campus" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3353.1801384189957!2d-96.66341832503231!3d32.81399168209672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x864ea3f96b6d08fb%3A0x678e5b7586138e10!2sDallas%20College%20Eastfield%20Campus!5e0!3m2!1sen!2sus!4v1793572574194!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+                </section>
+
+            </section>
+
+        </main>
+
+        <hr>
+
+        <footer>
+
+            <p>Email: <a href="mailto:e3411641@student.dcccd.edu">e3411641@student.dcccd.edu</a></p>
+            <p>&copy; Copyright 2026. All Rights Reserved.</p>
+            <p>Micah L. Lingerfelt</p>
+
+        
+        <!-- Chapter 11: LinkedIn social media link -->
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/micah-lingerfelt-a573363a6/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Visit LinkedIn (opens in a new tab)">
+                <img src="images/LI-In-Bug.png"
+                     alt="LinkedIn logo"
+                     width="36"
+                     height="36">
+            </a>
+        
+            <!-- Chapter 11: GitHub profile -->
+            <a href="https://github.com/Lee-103"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Visit my GitHub profile">
+                <img src="images/github-mark.svg"
+                     alt="GitHub logo"
+                     width="36"
+                     height="36">
+            </a>
+</div>
+
+    </footer>
+
+
+        <!-- Chapter 10: JavaScript -->
+        <script src="scripts/script.js"></script>
+
+    <script src="scripts/contact-form.js"></script>
+</body>
+
+</html>

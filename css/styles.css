@@ -1,0 +1,783 @@
+/*
+Student Name: Micah Lingerfelt
+File Name: styles.css
+Date: 12/04/2026
+Chapter: 11
+Assignment: Consider Your Turn
+*/
+
+/* CSS Reset */
+body, header, nav, main, footer, img, h1, h2, h3, p, ul, li, div, hr,
+section, article, aside, figure, figcaption, table, caption,
+thead, tbody, tr, th, td, form, fieldset, legend, label,
+input, select, textarea, button, audio {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Responsive Images */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Style rules for mobile viewport */
+
+/* Show mobile content and hide tablet-desktop content */
+.mobile {
+    display: block;
+}
+
+.tablet-desktop {
+    display: none;
+}
+
+/* Style rules for body and header */
+
+body {
+    background-color: #f4f7fb;
+    color: #202a35;
+    font-family: "Roboto", Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #162b4c;
+    color: #ffffff;
+    padding: 16px;
+    text-align: center;
+}
+
+/* Style rule for profile figure */
+
+.profile-figure {
+    margin: 0 auto 14px;
+}
+
+/* Style rule for profile image */
+
+header img {
+    width: 100px;
+    height: auto;
+    margin: 0 auto 12px;
+    border-radius: 18px;
+}
+
+/* Style rule for profile caption */
+
+.profile-caption {
+    font-size: 1.1em;
+    font-weight: bold;
+    line-height: 1.5;
+    margin-top: 10px;
+    color: #dcecff;
+}
+
+/* Style rules for portfolio heading */
+
+header h1 {
+    margin-top: 8px;
+}
+
+header p {
+    margin-bottom: 8px;
+}
+
+/* Style rules for navigation */
+
+nav {
+    background-color: #203a63;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav li {
+    display: block;
+    border-top: 1px solid #ffffff;
+}
+
+nav li:first-child {
+    border-top: none;
+}
+
+nav a {
+    display: block;
+    color: #ffffff;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Style rules for main content */
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 4%;
+    background-color: #ffffff;
+}
+
+main h2 {
+    color: #162b4c;
+    font-size: 1.8em;
+    margin-bottom: 12px;
+}
+
+main h3 {
+    color: #203a63;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+main p {
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* Style rules for homepage introduction */
+
+#introduction {
+    margin-bottom: 30px;
+}
+
+/* Style rules for featured projects section */
+
+#featured-projects {
+    margin-top: 20px;
+}
+
+.featured {
+    border-bottom: 2px solid #203a63;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+/* CSS Grid layout for project cards */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Style rules for individual project cards */
+
+.project-card {
+    background-color: #edf3fa;
+    border: 1px solid #c6d6e8;
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 4px 4px 10px rgba(22, 43, 76, 0.2);
+}
+
+/* Style rules for project headings */
+
+.project-card h3 {
+    color: #162b4c;
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 1.3em;
+}
+
+/* Style rules for project descriptions */
+
+.project-card p {
+    margin-bottom: 0;
+    line-height: 1.6;
+}
+
+/* Add spacing between project card paragraphs */
+
+.project-card p + p {
+    margin-top: 12px;
+}
+
+/* Chapter 8: Technology proficiency section */
+
+#proficiencies {
+    margin-top: 35px;
+}
+
+/* Hide the table for mobile screens */
+
+.skills-table {
+    display: none;
+}
+
+/* Display technology information as a mobile list */
+
+.skills-mobile-list {
+    list-style-type: none;
+    margin-top: 20px;
+}
+
+.skills-mobile-list li {
+    background-color: #edf3fa;
+    border: 1px solid #c6d6e8;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 3px 3px 8px rgba(22, 43, 76, 0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Chapter 10: Hover animation for technology skill cards */
+
+.skills-mobile-list li:hover {
+    transform: translateY(-10px);
+    box-shadow: 6px 10px 16px rgba(22, 43, 76, 0.3);
+}
+
+.skills-mobile-list strong {
+    display: block;
+    color: #162b4c;
+    margin-bottom: 6px;
+}
+
+.skills-mobile-list span {
+    display: block;
+    line-height: 1.5;
+}
+
+/* Chapter 8: Additional semantic aside */
+
+.learning-note {
+    background-color: #edf3fa;
+    border-left: 5px solid #203a63;
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 30px;
+    box-shadow: 3px 3px 8px rgba(22, 43, 76, 0.15);
+}
+
+.learning-note h2 {
+    font-size: 1.4em;
+}
+
+.learning-note p {
+    margin-bottom: 0;
+}
+
+/* Chapter 8: Contact form section */
+
+.contact-form-section {
+    margin-top: 35px;
+    margin-bottom: 35px;
+}
+
+/* Style rules for contact form */
+
+.contact-form {
+    background-color: #edf3fa;
+    border: 1px solid #c6d6e8;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 4px 4px 10px rgba(22, 43, 76, 0.2);
+}
+
+/* Style rules for fieldset */
+
+.contact-form fieldset {
+    border: 0;
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+}
+
+/* Style rules for form legend */
+
+.contact-form legend {
+    color: #162b4c;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+/* Mobile form layout */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+/* Style rules for form labels */
+
+.form-field label {
+    display: block;
+    color: #162b4c;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Style rules for form inputs */
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #9aadc5;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #202a35;
+    font-family: inherit;
+    font-size: 1em;
+}
+
+/* Style rule for message textarea */
+
+.form-field textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* Highlight selected form fields */
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: 2px solid #203a63;
+    outline-offset: 2px;
+}
+
+/* Style rules for submit button area */
+
+.form-actions {
+    margin-top: 20px;
+}
+
+/* Style rules for submit button */
+
+.submit-button {
+    width: 100%;
+    padding: 14px 24px;
+    background-color: #203a63;
+    color: #ffffff;
+    border: 0;
+    border-radius: 12px;
+    font-family: inherit;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Highlight submit button for keyboard navigation */
+
+.submit-button:focus-visible {
+    outline: 3px solid #718fb8;
+    outline-offset: 3px;
+}
+
+/* Style rules for footer */
+
+footer {
+    background-color: #162b4c;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Style rule for About Me section */
+
+#about {
+    border-left: 4px solid #203a63;
+    padding-left: 20px;
+}
+
+/* Style rule for About Me list */
+
+#about ul {
+    padding-left: 20px;
+}
+
+/* Style rule for hyperlinks */
+
+a {
+    text-decoration: none;
+}
+
+/* Style rule for responsive map */
+
+.map {
+    max-width: 100%;
+    width: 100%;
+    height: 300px;
+}
+
+/* Chapter 9: Background music section */
+
+#project-audio {
+    margin-top: 35px;
+}
+
+/* Style rules for audio sample card */
+
+.audio-card {
+    background-color: #edf3fa;
+    border: 1px solid #c6d6e8;
+    border-radius: 18px;
+    padding: 22px;
+    box-shadow: 4px 4px 10px rgba(22, 43, 76, 0.2);
+}
+
+/* Style rules for audio player */
+
+.audio-card audio {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+/* Media Query for Tablet Viewport */
+
+@media screen and (min-width: 481px) {
+
+    /* Hide mobile content and show tablet-desktop content */
+    .mobile {
+        display: none;
+    }
+
+    .tablet-desktop {
+        display: block;
+    }
+
+    /* Display navigation horizontally */
+    nav li {
+        display: inline-block;
+        border-top: none;
+    }
+
+    /* Adjust header image for tablets */
+    header img {
+        width: 120px;
+    }
+
+    /* Display project cards in two columns */
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Chapter 8: Hide mobile list and display table */
+    .skills-mobile-list {
+        display: none;
+    }
+
+    .skills-table {
+        display: table;
+        width: 100%;
+        margin-top: 20px;
+        border-collapse: collapse;
+        table-layout: fixed;
+        box-shadow: 4px 4px 10px rgba(22, 43, 76, 0.2);
+    }
+
+    /* Style rules for table caption */
+    .skills-table caption {
+        caption-side: top;
+        color: #162b4c;
+        font-weight: bold;
+        padding: 12px;
+    }
+
+    /* Style rules for table cells */
+    .skills-table th,
+    .skills-table td {
+        border: 1px solid #c6d6e8;
+        padding: 10px;
+        text-align: left;
+        overflow-wrap: anywhere;
+        font-size: 0.9em;
+        line-height: 1.5;
+    }
+
+    /* Style rules for table heading row */
+    .skills-table thead {
+        background-color: #162b4c;
+        color: #ffffff;
+    }
+
+    /* Style rules for table row headings */
+    .skills-table tbody th {
+        color: #162b4c;
+    }
+
+    /* Alternating table row colors */
+    .skills-table tbody tr:nth-child(even) {
+        background-color: #edf3fa;
+    }
+
+    /* Chapter 8: Two-column form layout for tablets */
+    .form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Message field spans both columns */
+    .form-field.full-width {
+        grid-column: 1 / -1;
+    }
+
+    /* Adjust submit button width */
+    .submit-button {
+        width: auto;
+    }
+
+}
+
+/* Media Query for Desktop Viewport */
+
+@media screen and (min-width: 900px) {
+
+    /* Display navigation horizontally */
+    nav li {
+        display: inline-block;
+        border-top: none;
+    }
+
+    /* Restore larger desktop header */
+    header {
+        padding: 24px;
+    }
+
+    header img {
+        width: 140px;
+    }
+
+    /* Display project cards in three columns */
+    .project-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    /* Chapter 8: Increase table spacing for desktop */
+    .skills-table th,
+    .skills-table td {
+        padding: 16px;
+        font-size: 1em;
+    }
+
+    /* Chapter 8: Desktop contact form styling */
+    .contact-form {
+        padding: 30px;
+    }
+
+    .form-grid {
+        column-gap: 22px;
+    }
+
+    /* Hover effect for submit button */
+    .submit-button:hover {
+        background-color: #162b4c;
+    }
+
+    /* Add a hover effect to navigation links */
+    nav a:hover {
+        background-color: #162b4c;
+    }
+
+    /* Highlight footer email on hover */
+    footer a:hover {
+        color: #8ecbff;
+        text-decoration: underline;
+    }
+
+}
+
+/* Chapter 10: Mobile hamburger navigation */
+
+.mobile-nav {
+    display: block;
+    background-color: #203a63;
+    text-align: right;
+}
+
+.mobile-nav .menu-toggle {
+    background-color: #203a63;
+    color: #ffffff;
+    border: 0;
+    padding: 14px 20px;
+    font-size: 1.8em;
+    cursor: pointer;
+}
+
+.mobile-nav #mobile-menu {
+    text-align: left;
+}
+
+.mobile-nav #mobile-menu[hidden] {
+    display: none;
+}
+
+.mobile-nav #mobile-menu a {
+    display: block;
+    color: #ffffff;
+    padding: 14px 20px;
+    border-top: 1px solid #ffffff;
+}
+
+.mobile-nav #mobile-menu a:hover,
+.mobile-nav #mobile-menu a:focus-visible {
+    background-color: #162b4c;
+}
+
+/* Chapter 10: CSS transform for project cards */
+
+/* Smooth transition when hovering over project cards */
+
+.project-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hide hamburger menu on tablets and desktops */
+
+@media screen and (min-width: 481px) {
+    .mobile-nav {
+        display: none;
+    }
+}
+
+/* Chapter 10: Project card hover transform */
+
+/* Apply hover effect regardless of viewport width */
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 6px 10px 16px rgba(22, 43, 76, 0.3);
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .project-card,
+    .skills-mobile-list li {
+        transition: none;
+    }
+}
+
+
+/* Chapter 11: LinkedIn social media icon */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 16px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 3px 3px 8px rgba(22, 43, 76, 0.2);
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.social-links img {
+    display: block;
+    width: 36px;
+    height: auto;
+    max-width: 100%;
+}
+
+.social-links a:hover {
+    transform: translateY(-4px);
+    box-shadow: 5px 7px 12px rgba(22, 43, 76, 0.3);
+}
+
+.social-links a:focus-visible {
+    outline: 3px solid #8ecbff;
+    outline-offset: 3px;
+}
+
+/* Tablet viewport */
+
+@media screen and (min-width: 481px) {
+    .social-links a {
+        padding: 11px;
+    }
+}
+
+/* Desktop viewport */
+
+@media screen and (min-width: 900px) {
+    .social-links a {
+        padding: 12px;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .social-links a {
+        transition: none;
+    }
+}
+
+/* Chapter 11: Keep the footer at the bottom of the page */
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* Chapter 11: Inline contact form submission feedback */
+
+.form-status {
+    margin-top: 16px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.form-status.success {
+    color: #17633f;
+}
+
+.form-status.error {
+    color: #a12b35;
+}
+
+.submit-button:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+
+/* Chapter 11: LinkedIn and GitHub side by side */
+
+.social-links {
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.social-links img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
